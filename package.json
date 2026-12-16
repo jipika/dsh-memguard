@@ -30,7 +30,8 @@
     "lib/client.js",
     "README.md",
     "LICENSE",
-    "cordis.patch.yml"
+    "cordis.patch.yml",
+    "assets"
   ],
   "keywords": [
     "dsh",
